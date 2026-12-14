@@ -1,0 +1,13 @@
+{
+	"name": "Real-ESRGAN AnimeVideo-v3 (2x, anime)",
+	"info": "Compact Real-ESRGAN model trained on anime and manga line art. Much smaller and faster than the photo Real-ESRGAN model.",
+	"tags": ["2x", "anime", "fast"],
+	"type": "multiarray",
+	"config": {
+		"inputName": "input",
+		"outputName": "output",
+		"blockSize": 256,
+		"shrinkSize": 16,
+		"scale": 2
+	}
+}

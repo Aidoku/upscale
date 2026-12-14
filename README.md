@@ -6,6 +6,10 @@ This repository contains image upscaling models that are installable within Aido
 
 - `waifu2x (photo, 2x, noise0)`: the latest version of waifu2x, with 2x scaling and noise0 denoising.
 - `Real-ESRGAN (photo, 2x)`: Real-ESRGAN 2x model for general images.
+- `Real-ESRGAN AnimeVideo-v3 (2x, anime)`: compact Real-ESRGAN model for anime and manga line art, much smaller and faster than the photo model.
+- `Anime4K (2x, anime)`: Anime4K CNN (L) upscaler, the fastest option.
+
+Model licenses are listed in [LICENSES.md](LICENSES.md).
 
 ## Using Custom Models in Aidoku
 
