@@ -29,3 +29,12 @@ Model files can be found [here](https://github.com/xinntao/Real-ESRGAN/blob/mast
 pip install spandrel
 python spandrel_convert.py path/to/model.pth
 ```
+
+## AnimeVideo-v3 and Anime4K
+
+Downloads the source weights (pinned and checksummed) and writes both `.mlpackage` files.
+
+```sh
+pip install torch==2.6.0 coremltools==8.3.0 numpy==1.26.4
+python anime_convert.py --out out
+```

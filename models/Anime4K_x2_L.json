@@ -1,0 +1,13 @@
+{
+	"name": "Anime4K (2x, anime)",
+	"info": "Anime4K CNN (L) upscaler rebuilt as a Core ML model. The fastest option, slightly softer than Real-ESRGAN.",
+	"tags": ["2x", "anime", "fastest"],
+	"type": "multiarray",
+	"config": {
+		"inputName": "input",
+		"outputName": "output",
+		"blockSize": 256,
+		"shrinkSize": 8,
+		"scale": 2
+	}
+}
