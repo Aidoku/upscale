@@ -3,9 +3,11 @@
 	"tags": ["2x"],
 	"type": "multiarray",
 	"miniOS": 16,
+	"version": 2,
 	"config": {
 		"inputName": "input",
 		"outputName": "output",
-		"blockSize": 256
+		"blockSize": 256,
+		"tileOverlap": 20
 	}
 }
